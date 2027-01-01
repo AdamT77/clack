@@ -1,5 +1,13 @@
 # @clack/prompts
 
+## 1.9.2
+
+### Patch Changes
+
+- [#674](https://github.com/bombshell-dev/clack/pull/674) [`6335d09`](https://github.com/bombshell-dev/clack/commit/6335d09de16202e48ddb7f3465546d8578b56bb7) Thanks [@ksuvar](https://github.com/ksuvar)! - Fall back to the default size of 80 columns and 20 rows when the output reports none or reports 0. `stream` now uses the same fallback, so it no longer puts every chunk on its own line when stdout is piped.
+- Updated dependencies [[`1ddebef`](https://github.com/bombshell-dev/clack/commit/1ddebef8a99231edef9e0ca7a58d590051aa0a8d), [`e449d9f`](https://github.com/bombshell-dev/clack/commit/e449d9f018b467ace3bed68ae5e64f77b549657e), [`13b053c`](https://github.com/bombshell-dev/clack/commit/13b053c8a4cf59a2ec2fe383e3c4aa4b57fea4c3), [`813c762`](https://github.com/bombshell-dev/clack/commit/813c7626e4720f44e3ae515a1edb6aff5f7cf7f6), [`6335d09`](https://github.com/bombshell-dev/clack/commit/6335d09de16202e48ddb7f3465546d8578b56bb7)]:
+  - @clack/core@1.6.2
+
 ## 1.9.1
 
 ### Patch Changes
